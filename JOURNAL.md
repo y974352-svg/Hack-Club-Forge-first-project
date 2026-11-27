@@ -38,3 +38,8 @@ AI was used to guide me through the wiring process and learning how to make sche
 
 <img width="1015" height="617" alt="Screenshot 2026-11-20 211012" src="https://github.com/user-attachments/assets/9d437702-3625-4e83-b9e3-ed9ad65ae500" />
 
+# November 26th: began wiring the microcontroller
+
+<img width="1162" height="671" alt="image" src="https://github.com/user-attachments/assets/de1d7a15-d69e-425f-80f5-8e2ab702dc8f" />
+
+
