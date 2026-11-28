@@ -40,6 +40,10 @@ AI was used to guide me through the wiring process and learning how to make sche
 
 # November 26th: began wiring the microcontroller
 
+I started to wire together the microcontroller pins to power and to the USB receptacle 
+so it could deliver its signals/data
+Will add resistors and additional components to complete the circuit
+
 <img width="1162" height="671" alt="image" src="https://github.com/user-attachments/assets/de1d7a15-d69e-425f-80f5-8e2ab702dc8f" />
 
 
