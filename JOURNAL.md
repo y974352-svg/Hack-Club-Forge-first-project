@@ -46,4 +46,12 @@ Will add resistors and additional components to complete the circuit
 
 <img width="1162" height="671" alt="image" src="https://github.com/user-attachments/assets/de1d7a15-d69e-425f-80f5-8e2ab702dc8f" />
 
+# December 1st: finished my rough wiring schematic
+
+I have completed the rough wiring for my sayodevice on my KiCad schematic
+There are many errors, but hey, that's part of learning, you know.
+Connected all my microcontroller pins and hall effect switches
+I will fix all the electrical errors and get started on the PCB schematic later
+
+<img width="1417" height="870" alt="Screenshot 2026-12-01 193039" src="https://github.com/user-attachments/assets/2740fd36-8fed-4f1b-9539-e3d9cb5928a9" />
 
