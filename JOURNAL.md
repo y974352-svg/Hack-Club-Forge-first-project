@@ -57,9 +57,9 @@ I will fix all the electrical errors and get started on the PCB schematic later
 
 # December 19st: finished and debugged my schematic, started PCB
 
-During my finishing of the wiring schematic, I learned how I can use net labels to connect pins 
+While finishing my wiring schematic, I learned how I can use net labels to connect pins 
 much more cleanly. I replaced all wires with net labels on my schematic and finally got rid of the errors
-I transferred my schematic into the PCB editor. Next session, I will debug and make my PCB nice and proper
+I transferred my schematic into the PCB editor. Next session, I will debug and make my PCB nice and proper, 
 and also add the magnetic switches, which I'm unsure how to add just yet, but I figure I can work that out somehow.
 
 <img width="1091" height="893" alt="image" src="https://github.com/user-attachments/assets/38838ea3-ecf1-44df-9730-c71fdb2f7c75" />
@@ -68,7 +68,18 @@ and also add the magnetic switches, which I'm unsure how to add just yet, but I 
 
 <img width="852" height="700" alt="image" src="https://github.com/user-attachments/assets/30988d03-a234-42c9-9ef6-18092d9cea8d" />
 
+# December 20th: began laying out my PCB, struggled a lot with routing tracks
 
+I got my general PCB layout finished, although I may tweak it a little bit.
+Routing tracks is proving to be quite difficult for me, as some wires for power and delivering signals are too big
+and won't fit into the pins, as it violates the design rule checker. I did learn that PCBs use vias to route tracks under other tracks, 
+which was pretty cool. I figure if I can crack down on this part of the project, I will be smooth sailing because this is quite hard.
+
+<img width="1353" height="903" alt="Screenshot 2026-12-20 175623" src="https://github.com/user-attachments/assets/72d76eca-0ca7-4691-978d-f2a03d953382" />
+
+<img width="697" height="638" alt="Screenshot 2026-12-20 172823" src="https://github.com/user-attachments/assets/3fd9fc7f-05ea-45c6-adaf-72374ac123b9" />
+
+<img width="1366" height="320" alt="Screenshot 2026-12-20 173756" src="https://github.com/user-attachments/assets/9c46afc7-0dcc-4746-8c8a-ae0a1d5c9267" />
 
 
 
