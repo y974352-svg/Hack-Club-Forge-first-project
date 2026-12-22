@@ -82,5 +82,19 @@ which was pretty cool. I figure if I can crack down on this part of the project,
 <img width="1366" height="320" alt="Screenshot 2026-12-20 173756" src="https://github.com/user-attachments/assets/9c46afc7-0dcc-4746-8c8a-ae0a1d5c9267" />
 
 
+# December 22nd: Finished my PCB layout and got the routing working
 
+I finally fixed all my tracks for my PCB. The problem was I was using too large clearance values, and my tracks were a bit too thick
+This caused a lot of overlap and wires not being able to fit in the microcontroller pins.
+I was able to fix it by using more organized track paths (although they could still be better lol) and using thinner tracks
+next day I will add the finishing touches and export it, where I will be able to work on firmware and 3d design soon.
+
+I will be fully transparent (I have been using Gemini AI to mentor and guide me through schematic and PCB design.
+I will most likely use it to help with firmware as well)
+
+<img width="1298" height="888" alt="Screenshot 2026-12-22 122358" src="https://github.com/user-attachments/assets/51d76956-ffdc-4c86-8d81-cecd95681e6b" />
+
+<img width="706" height="616" alt="Screenshot 2026-12-22 122345" src="https://github.com/user-attachments/assets/cfd2d8fb-5b04-415b-9bd9-ba70a6ea6c9f" />
+
+<img width="1298" height="882" alt="Screenshot 2026-12-22 121211" src="https://github.com/user-attachments/assets/52310985-7760-4322-96e2-dfa08f9bf2ef" />
 
