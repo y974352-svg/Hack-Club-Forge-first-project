@@ -98,3 +98,5 @@ I will most likely use it to help with firmware as well)
 
 <img width="1298" height="882" alt="Screenshot 2026-12-22 121211" src="https://github.com/user-attachments/assets/52310985-7760-4322-96e2-dfa08f9bf2ef" />
 
+# December 23rd: Added 3D model footprints to 3d viewer
+
