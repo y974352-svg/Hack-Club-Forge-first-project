@@ -100,3 +100,8 @@ I will most likely use it to help with firmware as well)
 
 # December 23rd: Added 3D model footprints to 3d viewer
 
+Today I added all the 3d models for all the footprints I used in my design. 
+Finding the 3d models for the switches and the screen was kind of a pain, though
+next day, I will make sure all the components on the board are aligned perfectly and ready to ship
+
+<img width="1422" height="842" alt="image" src="https://github.com/user-attachments/assets/14c80dab-8be1-4d07-8781-39082f62c1b2" />
