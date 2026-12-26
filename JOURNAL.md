@@ -105,3 +105,17 @@ Finding the 3d models for the switches and the screen was kind of a pain, though
 next day, I will make sure all the components on the board are aligned perfectly and ready to ship
 
 <img width="1422" height="842" alt="image" src="https://github.com/user-attachments/assets/14c80dab-8be1-4d07-8781-39082f62c1b2" />
+
+
+# December 24th: finished lining up all my components and completed my 3d diagram
+
+I finished the 3d models for my PCB and rechecked for any outstanding errors, as well as altering 
+the positions of some of my components to be lined up and proper. I believe I am almost ready to submit my design
+
+<img width="1335" height="726" alt="Screenshot 2026-12-25 115832" src="https://github.com/user-attachments/assets/61b3ad7c-8433-4d63-933d-8267f464edb2" />
+
+<img width="1472" height="1003" alt="Screenshot 2026-12-25 145141" src="https://github.com/user-attachments/assets/0ed0852d-bed7-4b56-9eb6-301f82de7a55" />
+
+<img width="1468" height="1006" alt="Screenshot 2026-12-25 145202" src="https://github.com/user-attachments/assets/3534de00-d887-4f68-9765-9b3a351f9eab" />
+
+
