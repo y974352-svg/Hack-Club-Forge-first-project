@@ -5,7 +5,7 @@ description: "Small 3-key macropad with magnetic switches and a rotary encoder "
 created_at: "2026-11-15"
 ---
 
-# November 15: began setting up the project
+# November 15th: began setting up the project
 
 Got familiar with Forge and Hack Club, and learned the rules and parameters for
 designing custom hardware and firmware
@@ -21,7 +21,7 @@ Materials I will need
 - USB-C port
 - component casing
 
-#  November 16: gathered parts for my KiCad schematic
+#  November 16th: gathered parts for my KiCad schematic
 
 Researched all the components I will need for the SayoDevice
 Learned how magnetic switches differ greatly from mechanical switches
@@ -29,7 +29,7 @@ Began working on the KiCad schematic; will begin wiring the next day
 
 <img width="1917" height="1132" alt="Screenshot 2026-11-16 214539" src="https://github.com/user-attachments/assets/66278197-fa70-4cf1-9115-96f229639f28" />
 
-# November 20: got every component needed, started to wire
+# November 20th: got every component needed, started to wire
 
 Added more components into my KiCad schematic, including small parts like transistors and 
 power flags, and wired the usb c receptacle on my schematic.
@@ -55,7 +55,7 @@ I will fix all the electrical errors and get started on the PCB schematic later
 
 <img width="1417" height="870" alt="Screenshot 2026-12-01 193039" src="https://github.com/user-attachments/assets/2740fd36-8fed-4f1b-9539-e3d9cb5928a9" />
 
-# December 19st: finished and debugged my schematic, started PCB
+# December 19th: finished and debugged my schematic, started PCB
 
 While finishing my wiring schematic, I learned how I can use net labels to connect pins 
 much more cleanly. I replaced all wires with net labels on my schematic and finally got rid of the errors
