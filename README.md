@@ -9,6 +9,8 @@ Log progress on the HE macropad project on Forge
 
 <img width="1225" height="783" alt="image" src="https://github.com/user-attachments/assets/af3a1719-61fc-455e-aa69-0ab375ac2746" />
 
+Welcome to my project! I started this back in November as a fun little side task I could do to keep myself occupied and learn new skills. My project is a macropad which has 3 keys, 2 boot buttons, a rotary encoder, and an OLED screen. I got the inspiration from the Sayodevice. Initially, I wanted to make one because I was obsessed with the game Geometry Dash and wanted a good input device. However, this device can be used for much more. The 3 keys can be programmed to do certain shortcuts like restarting, opening a new tab/window, and copy-pasting. The rotary encoder is also helpful for making things like adjusting brightness and volume very easy.
+
 ## Bill of Materials
 
 | Designator | Part / Value | Footprint / Package | Qty | Link |
