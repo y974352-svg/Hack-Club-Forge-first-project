@@ -5,7 +5,7 @@ description: "Small 3-key macropad with magnetic switches and a rotary encoder "
 created_at: "2026-11-15"
 ---
 
-# November 15th: began setting up the project. 0h 47m
+# November 15th: began setting up the project. 
 
 Got familiar with Forge and Hack Club, and learned the rules and parameters for
 designing custom hardware and firmware
@@ -21,7 +21,9 @@ Materials I will need
 - USB-C port
 - component casing
 
-#  November 16th: gathered parts for my KiCad schematic. 0h 58m
+**Total time spent: 0h 47m**
+
+#  November 16th: gathered parts for my KiCad schematic.
 
 Researched all the components I will need for the SayoDevice
 Learned how magnetic switches differ greatly from mechanical switches
@@ -29,7 +31,9 @@ Began working on the KiCad schematic; will begin wiring the next day
 
 <img width="1917" height="1132" alt="Screenshot 2026-11-16 214539" src="https://github.com/user-attachments/assets/66278197-fa70-4cf1-9115-96f229639f28" />
 
-# November 20th: got every component needed, started to wire. 1h 3m
+**Total time spent: 0h 58m**
+
+# November 20th: got every component needed, started to wire. 
 
 Added more components into my KiCad schematic, including small parts like transistors and 
 power flags, and wired the usb c receptacle on my schematic.
@@ -38,7 +42,9 @@ AI was used to guide me through the wiring process and learning how to make sche
 
 <img width="1015" height="617" alt="Screenshot 2026-11-20 211012" src="https://github.com/user-attachments/assets/9d437702-3625-4e83-b9e3-ed9ad65ae500" />
 
-# November 26th: began wiring the microcontroller. 0h 32m
+**Total time spent: 1h 3m**
+
+# November 26th: began wiring the microcontroller.
 
 I started to wire together the microcontroller pins to power and to the USB receptacle 
 so it could deliver its signals/data
@@ -46,7 +52,9 @@ Will add resistors and additional components to complete the circuit
 
 <img width="1162" height="671" alt="image" src="https://github.com/user-attachments/assets/de1d7a15-d69e-425f-80f5-8e2ab702dc8f" />
 
-# December 1st: finished my rough wiring schematic. 1h 6m
+**Total time spent: 0h 32m**
+
+# December 1st: finished my rough wiring schematic. 
 
 I have completed the rough wiring for my sayodevice on my KiCad schematic
 There are many errors, but hey, that's part of learning, you know.
@@ -55,7 +63,9 @@ I will fix all the electrical errors and get started on the PCB schematic later
 
 <img width="1417" height="870" alt="Screenshot 2026-12-01 193039" src="https://github.com/user-attachments/assets/2740fd36-8fed-4f1b-9539-e3d9cb5928a9" />
 
-# December 19th: finished and debugged my schematic, started PCB. 1 hr 57m
+**Total time spent: 1h 6m**
+
+# December 19th: finished and debugged my schematic, started PCB.
 
 While finishing my wiring schematic, I learned how I can use net labels to connect pins 
 much more cleanly. I replaced all wires with net labels on my schematic and finally got rid of the errors
@@ -68,7 +78,9 @@ and also add the magnetic switches, which I'm unsure how to add just yet, but I 
 
 <img width="852" height="700" alt="image" src="https://github.com/user-attachments/assets/30988d03-a234-42c9-9ef6-18092d9cea8d" />
 
-# December 20th: began laying out my PCB, struggled a lot with routing tracks. 2h 10m
+**Total time spent: 1h 57m**
+
+# December 20th: began laying out my PCB, struggled a lot with routing tracks.
 
 I got my general PCB layout finished, although I may tweak it a little bit.
 Routing tracks is proving to be quite difficult for me, as some wires for power and delivering signals are too big
@@ -81,10 +93,11 @@ which was pretty cool. I figure if I can crack down on this part of the project,
 
 <img width="1366" height="320" alt="Screenshot 2026-12-20 173756" src="https://github.com/user-attachments/assets/9c46afc7-0dcc-4746-8c8a-ae0a1d5c9267" />
 
+**Total time spent: 2h 10m**
 
-# December 22nd: Finished my PCB layout and got the routing working. 1h 38m
+# December 22nd: Finished my PCB layout and got the routing working. 
 
-I finally fixed all my tracks for my PCB. The problem was I was using too large clearance values, and my tracks were a bit too thick
+I finally fixed all my tracks for my PCB. The problem was I was using too-large clearance values, and my tracks were a bit too thick
 This caused a lot of overlap and wires not being able to fit in the microcontroller pins.
 I was able to fix it by using more organized track paths (although they could still be better lol) and using thinner tracks
 next day I will add the finishing touches and export it, where I will be able to work on firmware and 3d design soon.
@@ -98,7 +111,9 @@ I will most likely use it to help with firmware as well)
 
 <img width="1298" height="882" alt="Screenshot 2026-12-22 121211" src="https://github.com/user-attachments/assets/52310985-7760-4322-96e2-dfa08f9bf2ef" />
 
-# December 23rd: Added 3D model footprints to 3d viewer. 1h 3m
+**Total time spent: 1h 38m**
+
+# December 23rd: Added 3D model footprints to 3d viewer.
 
 Today I added all the 3d models for all the footprints I used in my design. 
 Finding the 3d models for the switches and the screen was kind of a pain, though
@@ -106,8 +121,9 @@ next day, I will make sure all the components on the board are aligned perfectly
 
 <img width="1422" height="842" alt="image" src="https://github.com/user-attachments/assets/14c80dab-8be1-4d07-8781-39082f62c1b2" />
 
+**Total time spent: 1h 3m**
 
-# December 24th: finished lining up all my components and completed my 3d diagram. 1h 12m
+# December 24th: finished lining up all my components and completed my 3d diagram. 
 
 I finished the 3d models for my PCB and rechecked for any outstanding errors, as well as altering 
 the positions of some of my components to be lined up and proper. I believe I am almost ready to submit my design
@@ -118,4 +134,5 @@ the positions of some of my components to be lined up and proper. I believe I am
 
 <img width="1468" height="1006" alt="Screenshot 2026-12-25 145202" src="https://github.com/user-attachments/assets/3534de00-d887-4f68-9765-9b3a351f9eab" />
 
+**Total time spent: 1h 12m**
 
