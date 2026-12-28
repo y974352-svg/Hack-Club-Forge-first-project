@@ -5,7 +5,7 @@ description: "Small 3-key macropad with magnetic switches and a rotary encoder "
 created_at: "2026-11-15"
 ---
 
-# November 15th: began setting up the project
+# November 15th: began setting up the project. 0h 47m
 
 Got familiar with Forge and Hack Club, and learned the rules and parameters for
 designing custom hardware and firmware
@@ -21,7 +21,7 @@ Materials I will need
 - USB-C port
 - component casing
 
-#  November 16th: gathered parts for my KiCad schematic
+#  November 16th: gathered parts for my KiCad schematic. 0h 58m
 
 Researched all the components I will need for the SayoDevice
 Learned how magnetic switches differ greatly from mechanical switches
@@ -29,7 +29,7 @@ Began working on the KiCad schematic; will begin wiring the next day
 
 <img width="1917" height="1132" alt="Screenshot 2026-11-16 214539" src="https://github.com/user-attachments/assets/66278197-fa70-4cf1-9115-96f229639f28" />
 
-# November 20th: got every component needed, started to wire
+# November 20th: got every component needed, started to wire. 1h 3m
 
 Added more components into my KiCad schematic, including small parts like transistors and 
 power flags, and wired the usb c receptacle on my schematic.
@@ -38,7 +38,7 @@ AI was used to guide me through the wiring process and learning how to make sche
 
 <img width="1015" height="617" alt="Screenshot 2026-11-20 211012" src="https://github.com/user-attachments/assets/9d437702-3625-4e83-b9e3-ed9ad65ae500" />
 
-# November 26th: began wiring the microcontroller
+# November 26th: began wiring the microcontroller. 0h 32m
 
 I started to wire together the microcontroller pins to power and to the USB receptacle 
 so it could deliver its signals/data
@@ -46,7 +46,7 @@ Will add resistors and additional components to complete the circuit
 
 <img width="1162" height="671" alt="image" src="https://github.com/user-attachments/assets/de1d7a15-d69e-425f-80f5-8e2ab702dc8f" />
 
-# December 1st: finished my rough wiring schematic
+# December 1st: finished my rough wiring schematic. 1h 6m
 
 I have completed the rough wiring for my sayodevice on my KiCad schematic
 There are many errors, but hey, that's part of learning, you know.
@@ -55,7 +55,7 @@ I will fix all the electrical errors and get started on the PCB schematic later
 
 <img width="1417" height="870" alt="Screenshot 2026-12-01 193039" src="https://github.com/user-attachments/assets/2740fd36-8fed-4f1b-9539-e3d9cb5928a9" />
 
-# December 19th: finished and debugged my schematic, started PCB
+# December 19th: finished and debugged my schematic, started PCB. 1 hr 57m
 
 While finishing my wiring schematic, I learned how I can use net labels to connect pins 
 much more cleanly. I replaced all wires with net labels on my schematic and finally got rid of the errors
@@ -68,7 +68,7 @@ and also add the magnetic switches, which I'm unsure how to add just yet, but I 
 
 <img width="852" height="700" alt="image" src="https://github.com/user-attachments/assets/30988d03-a234-42c9-9ef6-18092d9cea8d" />
 
-# December 20th: began laying out my PCB, struggled a lot with routing tracks
+# December 20th: began laying out my PCB, struggled a lot with routing tracks. 2h 10m
 
 I got my general PCB layout finished, although I may tweak it a little bit.
 Routing tracks is proving to be quite difficult for me, as some wires for power and delivering signals are too big
@@ -82,7 +82,7 @@ which was pretty cool. I figure if I can crack down on this part of the project,
 <img width="1366" height="320" alt="Screenshot 2026-12-20 173756" src="https://github.com/user-attachments/assets/9c46afc7-0dcc-4746-8c8a-ae0a1d5c9267" />
 
 
-# December 22nd: Finished my PCB layout and got the routing working
+# December 22nd: Finished my PCB layout and got the routing working. 1h 38m
 
 I finally fixed all my tracks for my PCB. The problem was I was using too large clearance values, and my tracks were a bit too thick
 This caused a lot of overlap and wires not being able to fit in the microcontroller pins.
@@ -98,7 +98,7 @@ I will most likely use it to help with firmware as well)
 
 <img width="1298" height="882" alt="Screenshot 2026-12-22 121211" src="https://github.com/user-attachments/assets/52310985-7760-4322-96e2-dfa08f9bf2ef" />
 
-# December 23rd: Added 3D model footprints to 3d viewer
+# December 23rd: Added 3D model footprints to 3d viewer. 1h 3m
 
 Today I added all the 3d models for all the footprints I used in my design. 
 Finding the 3d models for the switches and the screen was kind of a pain, though
@@ -107,7 +107,7 @@ next day, I will make sure all the components on the board are aligned perfectly
 <img width="1422" height="842" alt="image" src="https://github.com/user-attachments/assets/14c80dab-8be1-4d07-8781-39082f62c1b2" />
 
 
-# December 24th: finished lining up all my components and completed my 3d diagram
+# December 24th: finished lining up all my components and completed my 3d diagram. 1h 12m
 
 I finished the 3d models for my PCB and rechecked for any outstanding errors, as well as altering 
 the positions of some of my components to be lined up and proper. I believe I am almost ready to submit my design
